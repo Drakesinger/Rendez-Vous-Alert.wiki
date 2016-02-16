@@ -1,0 +1,51 @@
+# Rendez-Vous-Alert
+A J2EE Web-Application project done for the J2EE course.
+
+## Description
+A web-application that allows users to manage their planning and receive notifications in the form of emails sent to the address(es) they supply for each event at a certain time.
+
+The web-application presents a main calendar view where one can click on a section to create a new appointement/event, set up it's name and the reminder settings.
+User can delete and edit the appointment and it's data.
+
+## Features
+- [ ] Calendar-view
+- [ ] Users
+    - [ ] User Creation
+    - [ ] User Login & Logout
+    - [ ] User Deletion *
+    - [ ] User Update *
+- [ ] Event 
+    - [ ] Event Creation
+    - [ ] Event Update
+    - [ ] Event Deletion
+- [ ] Notification
+    - [ ] Notification Creation
+    - [ ] Notification Update *
+    - [ ] Notification Deletion *
+    - [ ] Email send *
+    - [ ] Timer
+- [ ] Tests
+    - [ ] To be filled
+    - [ ] .
+    - [ ] ..
+    - [ ] ...
+    - [ ] ....
+    - [ ] .....
+
+Features marked with * are optional.
+
+### Details
+* Section
+    * Hour-view (00-24 or 00-12AM 00-12PM)
+    * Day-view 
+        * Morning 8-12
+        * Afternoon 12-17
+        * Evening 17-22
+
+* Event
+    * Name of the event
+    * Reminder
+        * Email address
+        * Time of notification
+
+
