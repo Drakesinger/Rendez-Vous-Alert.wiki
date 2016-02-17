@@ -36,7 +36,7 @@ User can delete and edit the appointment and it's data.
 
 Features marked with * are optional.
 
-### Details
+###Details
 * Section
     * Hour-view (00-24 or 00-12AM 00-12PM)
     * Day-view 
