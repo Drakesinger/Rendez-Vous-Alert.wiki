@@ -36,7 +36,7 @@ User can delete and edit the appointment and it's data.
 
 Features marked with * are optional.
 
-### Details
+## Details
 * <a name="section">Section</a>
     * Hour-view (00-24 or 00-12AM 00-12PM)
     * Day-view 
@@ -50,5 +50,11 @@ Features marked with * are optional.
     * Reminder
         * Email address
         * Time of notification
+
+## Constraints
+    * Framework : JEE
+    * Deadline  : ...
+    * Other     : ...
+
 
 
